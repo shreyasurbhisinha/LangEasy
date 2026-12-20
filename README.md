@@ -1,6 +1,6 @@
 # LangEasy
 
-A friendly language-learning platform for short daily sessions. Phase 1 is a React + FastAPI + PostgreSQL MVP with no AI features and no mandatory paid hosting.
+A friendly language-learning platform for short daily sessions. 
 
 **Current status:** Phase 5 — core learning engine. Email verification still needs a chosen SMTP provider.
 
