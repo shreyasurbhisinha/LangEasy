@@ -1,0 +1,18 @@
+---
+description: Ask the project owner before creating or using any remote account
+alwaysApply: true
+---
+
+# Remote accounts need owner permission
+
+Do not create, sign in to, select, or configure a remote account unless the project owner has explicitly approved that specific account in the current conversation.
+
+This includes GitHub, Supabase, Render, Cloudflare, Google OAuth, SMTP/email, analytics, and any other hosted service.
+
+Before any remote setup:
+
+1. Stop and ask which account or organization to use.
+2. Wait for an explicit answer.
+3. Do not infer an account from the local machine, Git config, browser sessions, or earlier projects.
+
+Local files, local Git initialization, and documentation may proceed without a remote account. Pushing, creating hosted projects, storing cloud secrets, and changing remote settings may not.

@@ -1,0 +1,1 @@
+"""LangEasy FastAPI application package."""
